@@ -1,0 +1,1 @@
+/home/snow/Rusticles/Feedback/log_analyse/target/debug/log_analyse: /home/snow/Rusticles/Feedback/log_analyse/src/analyse_log.rs /home/snow/Rusticles/Feedback/log_analyse/src/generete_log.rs /home/snow/Rusticles/Feedback/log_analyse/src/main.rs
